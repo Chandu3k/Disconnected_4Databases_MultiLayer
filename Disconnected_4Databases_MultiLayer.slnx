@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/APi/">
+    <Project Path="ADO.Net_DisConnected/ADO.Net_DisConnected.csproj" />
+  </Folder>
+  <Folder Name="/Class Libraries/">
+    <Project Path="BussinessEntites/BussinessEntites.csproj" />
+    <Project Path="DBConnectivity/DBConnectivity.csproj" />
+    <Project Path="Repository/Repository.csproj" />
+    <Project Path="Service/Service.csproj" />
+  </Folder>
+  <Folder Name="/Unit Testing/" />
+</Solution>
