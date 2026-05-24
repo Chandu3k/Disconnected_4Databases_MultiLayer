@@ -8,5 +8,11 @@ namespace BussinessEntites.Utils
 {
     internal class ConnectionString
     {
+<<<<<<< Updated upstream
+=======
+        public const string HotelConnectionString = "HotelManagement_UATConnectionString";
+        public const string RestaurantConnectionString = "RESTAURENT_UATConnectionString";
+
+>>>>>>> Stashed changes
     }
 }

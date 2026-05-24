@@ -8,5 +8,13 @@ namespace BussinessEntites.Interfaces
 {
     internal interface IConnectionFactory
     {
+<<<<<<< Updated upstream
+=======
+        SqlConnection HotelConnectionString();
+
+        SqlConnection RestaurantConnectionString();
+
+
+>>>>>>> Stashed changes
     }
 }
