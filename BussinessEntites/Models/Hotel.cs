@@ -6,7 +6,16 @@ using System.Threading.Tasks;
 
 namespace BussinessEntites.Models
 {
-    internal class Hotel
+    public class Hotel
     {
+        public int Id { get; set; }
+
+        public string HotelName { get; set; }
+
+        public string Location { get; set; }
+
+        public bool IsActive { get; set; }
+
+        public DateTime CreatedDate { get; set; }
     }
 }

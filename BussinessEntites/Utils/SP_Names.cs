@@ -6,7 +6,12 @@ using System.Threading.Tasks;
 
 namespace BussinessEntites.Utils
 {
-    internal class SP_Names
+    public static class SP_Names
     {
+        public const string GetAllHotels = "Usp_GetAllHotels";
+        public const string GetHotelById = "Usp_GetHotelById";
+        public const string AddHotel = "Usp_AddHotel";
+        public const string UpdateHotel = "Usp_UpdateHotel";
+        public const string DeleteHotel = "Usp_DeleteHotel";
     }
 }

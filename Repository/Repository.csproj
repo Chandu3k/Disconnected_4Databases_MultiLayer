@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\BussinessEntites\BussinessEntites.csproj" />
+    <ProjectReference Include="..\DBConnectivity\DBConnectivity.csproj" />
+  </ItemGroup>
+
 </Project>

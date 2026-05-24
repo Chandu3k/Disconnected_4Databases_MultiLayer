@@ -6,7 +6,14 @@ using System.Threading.Tasks;
 
 namespace BussinessEntites.Dtos
 {
-    internal class HotelDto
+    public class HotelDto
     {
+        public int Id { get; set; }
+
+        public string HotelName { get; set; }
+
+        public string Location { get; set; }
+
+        public bool IsActive { get; set; }
     }
 }

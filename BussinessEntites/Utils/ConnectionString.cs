@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace BussinessEntites.Utils
 {
-    internal class ConnectionString
+    public static class ConnectionString
     {
+        public const string HotelConnectionString = "HotelManagement_UATConnectionString";
+
     }
 }
